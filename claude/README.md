@@ -1,6 +1,6 @@
-# aCreator v2.1.2
+# aCreator v2.1.3
 
-Current deployment: `aCreator-v2.1.2-Claude.zip` (one instruction, seven context files). See `distribution/` in repository for exact deployment payload. Shared Knowledge 3.6.5. Live regression pending.
+Current deployment: `aCreator-v2.1.3-Claude.zip` (one instruction, seven context files). See `distribution/` in repository for exact deployment payload. Shared Knowledge 3.6.5. Live regression pending.
 
 ## Historical documentation (not current setup instructions)
 

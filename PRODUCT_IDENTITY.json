@@ -5,9 +5,9 @@
   "repository_type": "PRODUCT",
   "platform": "SIMS Editorial Platform",
   "platform_compatibility": "1.x",
-  "current_version": "2.1.2",
+  "current_version": "2.1.3",
   "shared_version": "3.6.5",
-  "product_compatibility": "2.1.2",
+  "product_compatibility": "2.1.3",
   "release_status": "RELEASE_CANDIDATE",
-  "notes": "v2.1.1 evidence gate retained; v2.1.2 deployment synchronized. Claude/SBM live regression and HTML byte equality not verified."
+  "notes": "Instruction organization and gate clarification; live Claude/SBM regression pending."
 }

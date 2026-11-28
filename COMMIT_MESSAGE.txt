@@ -1,1 +1,1 @@
-chore(creator): synchronize repository and Claude distribution v2.1.2
+chore(creator): consolidate Claude instructions and synchronize v2.1.3

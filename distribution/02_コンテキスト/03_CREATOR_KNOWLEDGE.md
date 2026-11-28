@@ -1,4 +1,4 @@
-# aCreator v2.1.2 — 03_CREATOR_KNOWLEDGE.md
+# aCreator v2.1.3 — 03_CREATOR_KNOWLEDGE.md
 
 以下のSOURCE見出しは元資料の識別名です。ファイルシステム上のパスではありません。
 

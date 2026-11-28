@@ -1,4 +1,4 @@
-# aCreator v2.1.2 — 04_CREATOR_PATTERNS.md
+# aCreator v2.1.3 — 04_CREATOR_PATTERNS.md
 
 以下のSOURCE見出しは元資料の識別名です。ファイルシステム上のパスではありません。
 

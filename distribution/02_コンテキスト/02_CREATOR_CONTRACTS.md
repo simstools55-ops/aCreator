@@ -1,4 +1,4 @@
-# aCreator v2.1.2 — 02_CREATOR_CONTRACTS.md
+# aCreator v2.1.3 — 02_CREATOR_CONTRACTS.md
 
 以下のSOURCE見出しは元資料の識別名です。ファイルシステム上のパスではありません。
 
@@ -2067,7 +2067,7 @@ Learning records may store predicted citation sections and later human observati
 
 
 ## v2.0.8 output schema amendment
-- `SIMS_ARTICLE_CREATOR_V1` JSON root: `product_version` = `2.1.2`, `shared_version` = `3.6.5`（新規生成必須）。
+- `SIMS_ARTICLE_CREATOR_V1` JSON root: `product_version` = `2.1.3`, `shared_version` = `3.6.5`（新規生成必須）。
 - schemaでは後方互換のためoptional。`editorial_core`への格納のみでは新規生成条件を満たさない。
 
 

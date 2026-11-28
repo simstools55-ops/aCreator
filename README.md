@@ -1,3 +1,9 @@
+# aCreator v2.1.3
+
+Current deployment: `aCreator-v2.1.3-Claude.zip` (one instruction, seven context files). `distribution/` is canonical. Shared Knowledge 3.6.5. Live regression pending.
+
+## Historical documentation
+
 # aCreator v2.1.2
 
 Current deployment: `aCreator-v2.1.2-Claude.zip` (one instruction, seven context files). See `distribution/` in repository for exact deployment payload. Shared Knowledge 3.6.5. Live regression pending.

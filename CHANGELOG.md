@@ -1,3 +1,8 @@
+## v2.1.2
+
+- Synchronize Claude deployment and repository; retain v2.1.1 evidence gate.
+- Standardize Japanese setup instructions.
+
 ## v2.1.0 — distribution release (2026-11-05)
 - Promoted audited T08 RC2 payload without modifying Claude runtime or contexts.
 - Documented limitation: standalone HTML/article JSON byte equality not independently verified; content-level review passed.

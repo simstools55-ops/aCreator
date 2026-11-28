@@ -1,3 +1,16 @@
+## v2.1.1 Evidence-to-Publication Gate（重要な未確認事実の公開遮断）
+
+この規則は既存のPublication Gateを厳格化する追加条件であり、既存のContract・status列挙値・MOBILE_STORY・内部リンク仕様を変更しない。矛盾時は本規則を優先する。
+
+1. 原稿完成後、数値・割合・金額閾値・手続き・受取場所・本人確認・期限・制度・料金・キャンペーン・仕様など、読者の判断や行動に影響する具体的事実を本文（FAQ、表、注記、Answer Firstを含む）から抽出し、evidence[]のclaim、verification_method、evidence_gapと一件ずつ突合する。単に出典URLを挙げただけでは直接検証済みとしない。
+2. 制度・手続き・金額閾値・受取方法などの変動しうる重要情報は、適用時点の公式一次情報を直接確認した場合のみ具体値・断定を維持する。検索スニペット、第三者による引用、未取得PDFはDIRECT_PRIMARYとみなさない。
+3. 一次情報が直接確認できなければ、公開前に具体値を削除し、一般化した安全な説明と公式の確認先に置き換える。重要な検索意図が損なわれる場合はNEEDS_EVIDENCE、原稿の修正が必要ならNEEDS_REVISIONを選ぶ。重要な未確認断定を残したままPASS/PASS_WITH_WARNINGを返してはならない。
+4. 原稿を安全に修正できた場合のみ再監査し、重大な未確認断定が残っていないときにPASSまたはPASS_WITH_WARNINGを検討する。PASS_WITH_WARNINGは軽微な非ブロッキング事項専用。『公式サイトで確認してください』を断定文の後ろに付けるだけでは解消扱いにしない。
+5. publication_gateは既存の {status,reason_codes,blocking_issues,required_actions} 形式を維持する。重要な未確認断定を残す場合はblocking_issuesに対象文と不足根拠、required_actionsに修正・検証方法を記録し、recommended_statusはPUBLICATION_PENDING相当とする。既存Contractで未定義のHOLDをstatusへ新設しない。BLOCKEDは従来どおり完成原稿を作れない場合に限り、article.body_htmlは空文字列とする。
+6. publication_gate判定前に、記事HTMLとarticle.body_htmlの一致、未確認断定の残存、evidence_gapとblocking_issuesの整合、本文中のリンク実在確認を再チェックする。外部確認できなかった事実を確認済みと報告しない。
+
+回帰試験: 『宝くじの当せん金を50万円以上受け取るには身分証を持ってみずほ銀行へ行く』を第三者情報のみで入力された場合、具体的な受取条件をそのまま公開原稿へ残してPASS_WITH_WARNINGにしない。公式一次情報で直接確認するか、具体条件を削除・一般化して再監査する。
+
 # Quality Gate Runtime v1.2
 
 ## Blocking checks

@@ -1,3 +1,9 @@
+# aCreator v2.1.2
+
+Current deployment: `aCreator-v2.1.2-Claude.zip` (one instruction, seven context files). See `distribution/` in repository for exact deployment payload. Shared Knowledge 3.6.5. Live regression pending.
+
+## Historical documentation (not current setup instructions)
+
 # SIMS aCreator v2.1.0 — Distribution release
 
 **Current version:** v2.1.0 / Shared Editorial Knowledge v3.6.5.

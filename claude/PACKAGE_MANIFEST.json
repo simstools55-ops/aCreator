@@ -1,12 +1,12 @@
 {
   "package_name": "SIMS-Article-Creator-Claude",
-  "package_version": "1.7.2",
+  "package_version": "2.1.2",
   "product_code": "CREATOR",
   "compatible_product_versions": [
-    "1.7.2"
+    "2.1.2"
   ],
   "platform_compatibility": "1.x",
-  "shared_version": "3.3.0",
+  "shared_version": "3.6.5",
   "contract_versions": {
     "creator_treatment_request": "1.0",
     "creator_treatment_result": "1.0",
@@ -20,5 +20,5 @@
     "shared/platform/SNAPSHOT_MANIFEST.json"
   ],
   "removed_files": [],
-  "generated_at": "2026-09-04T10:42:05+09:00"
+  "deployment_payload": "../distribution"
 }

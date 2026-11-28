@@ -1,3 +1,8 @@
+## v2.1.2
+
+- Synchronize Claude deployment and repository; retain v2.1.1 evidence gate.
+- Standardize Japanese setup instructions.
+
 # Changelog
 
 ## 1.4.0 - 2026-08-01

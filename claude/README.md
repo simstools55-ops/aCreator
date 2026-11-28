@@ -1,3 +1,9 @@
+# aCreator v2.1.2
+
+Current deployment: `aCreator-v2.1.2-Claude.zip` (one instruction, seven context files). See `distribution/` in repository for exact deployment payload. Shared Knowledge 3.6.5. Live regression pending.
+
+## Historical documentation (not current setup instructions)
+
 # aCreator Claude Project v2.0.0
 
 `PROJECT_INSTRUCTIONS.md`はClaude Projectの「手順」へ登録してください。`shared/`、`knowledge/`、`runtime/`、`patterns/`、`contracts/`、`templates/`はClaude Projectの「ファイル」へ登録します。

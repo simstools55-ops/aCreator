@@ -1,1 +1,1 @@
-release(acreator): publish v2.1.0 with documented HTML byte-match limitation
+chore(creator): synchronize repository and Claude distribution v2.1.2

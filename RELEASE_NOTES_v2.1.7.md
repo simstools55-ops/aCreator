@@ -1,0 +1,1 @@
+v2.1.7 canonical distribution: F01–F13 common audit rules, standalone unchanged article schema and new learning 1.2.0 schema. Shared 3.6.5 and Treatment unchanged. Legacy split-source rebuild not certified; live UAT and SBM import pending.

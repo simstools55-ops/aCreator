@@ -1,0 +1,2 @@
+# Live UAT pending
+Use actual SBM referral for お歳暮 お礼状 メール 親戚 (manner-note55, LIGHT_BLUE, MANAGER_SINGLE_SERP_ENTRY_CHECK). Compare MOBILE_STORY and DESKTOP_FIRST using same fixed Coverage Ledger. Check receipt, exact input identity, no fabricated evidence, same SEO criteria, natural mobile paragraphs, complete HTML and JSON equality, publication gate, provisional learning, SBM import. Repeat keyword-only, BOS, Treatment, troubleshooting, affiliate Golden Article ピアノ講座 口コミ, missing evidence, human review. Record actual results; no live pass claimed.

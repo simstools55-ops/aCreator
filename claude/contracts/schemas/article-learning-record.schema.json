@@ -1,0 +1,494 @@
+{
+  "type": "object",
+  "properties": {
+    "format": {
+      "const": "SIMS_ARTICLE_LEARNING_RECORD_V1"
+    },
+    "record_version": {
+      "const": "1.2.0"
+    },
+    "record_status": {
+      "enum": [
+        "PROVISIONAL",
+        "CONFIRMED"
+      ]
+    },
+    "record_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "execution_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "article_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "article_context": {
+      "type": "object",
+      "properties": {
+        "main_keyword": {
+          "type": "string"
+        },
+        "article_type": {
+          "type": "string"
+        },
+        "monetization": {
+          "type": "string"
+        },
+        "platform": {
+          "type": "string"
+        },
+        "blog_profile_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "main_keyword",
+        "article_type",
+        "monetization",
+        "platform",
+        "blog_profile_id"
+      ],
+      "additionalProperties": false
+    },
+    "system_evaluation": {
+      "type": "object",
+      "properties": {
+        "publication_status": {
+          "enum": [
+            "PASS",
+            "PASS_WITH_WARNING",
+            "NEEDS_EVIDENCE",
+            "NEEDS_REVISION",
+            "BLOCKED"
+          ]
+        },
+        "overall_score": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "warnings": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "successful_elements": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "suspected_defects": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "predicted_citation_sections": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "section": {
+                "type": "string"
+              },
+              "candidate_type": {
+                "enum": [
+                  "AI_OVERVIEW",
+                  "FEATURED_SNIPPET",
+                  "FAQ",
+                  "COMPARISON_TABLE",
+                  "HOWTO_STEPS"
+                ]
+              },
+              "confidence": {
+                "enum": [
+                  "LOW",
+                  "MEDIUM",
+                  "HIGH"
+                ]
+              },
+              "selection_reason": {
+                "type": "string"
+              },
+              "observed_result": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "section",
+              "candidate_type",
+              "confidence",
+              "selection_reason",
+              "observed_result"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "publication_status",
+        "overall_score",
+        "warnings",
+        "successful_elements",
+        "suspected_defects",
+        "predicted_citation_sections"
+      ],
+      "additionalProperties": false
+    },
+    "human_review": {
+      "type": "object",
+      "properties": {
+        "publish_ready": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "published": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "manual_edit_minutes": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "edit_level": {
+          "enum": [
+            null,
+            "NONE",
+            "MINOR",
+            "MODERATE",
+            "MAJOR",
+            "REWRITE"
+          ]
+        },
+        "edited_components": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "dimension_scores": {
+          "type": "object",
+          "properties": {
+            "seo_quality": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 100
+            },
+            "blogger_voice": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 100
+            },
+            "reader_satisfaction": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 100
+            },
+            "factual_reliability": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 100
+            },
+            "monetization_quality": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 100
+            },
+            "publish_workability": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          "required": [
+            "seo_quality",
+            "blogger_voice",
+            "reader_satisfaction",
+            "factual_reliability",
+            "monetization_quality",
+            "publish_workability"
+          ],
+          "additionalProperties": false
+        },
+        "reviewer_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "citation_observations": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "object"
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "publish_ready",
+        "published",
+        "manual_edit_minutes",
+        "edit_level",
+        "edited_components",
+        "dimension_scores",
+        "reviewer_notes",
+        "citation_observations"
+      ],
+      "additionalProperties": false
+    },
+    "diagnosis": {
+      "type": "object",
+      "properties": {
+        "confirmed_defects": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "root_cause_candidates": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "PROJECT_INSTRUCTIONS",
+              "RUNTIME",
+              "KNOWLEDGE",
+              "PATTERN",
+              "CONTRACT",
+              "TEMPLATE",
+              "BLOG_PROFILE",
+              "USER_INPUT",
+              "INPUT_DATA",
+              "SEARCH_LIMITATION",
+              "EXTERNAL_SOURCE",
+              "NONE"
+            ]
+          },
+          "uniqueItems": true
+        },
+        "recommended_changes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "asset_change_candidates": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "asset_type": {
+                "enum": [
+                  "PROJECT_INSTRUCTIONS",
+                  "RUNTIME",
+                  "KNOWLEDGE",
+                  "PATTERN",
+                  "CONTRACT",
+                  "TEMPLATE",
+                  "BLOG_PROFILE"
+                ]
+              },
+              "target_file": {
+                "type": "string"
+              },
+              "issue": {
+                "type": "string"
+              },
+              "evidence_count": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "priority": {
+                "enum": [
+                  "A",
+                  "B",
+                  "C"
+                ]
+              },
+              "expected_effect": {
+                "type": "string"
+              },
+              "regression_risk": {
+                "enum": [
+                  "LOW",
+                  "MEDIUM",
+                  "HIGH"
+                ]
+              },
+              "status": {
+                "enum": [
+                  "OBSERVE",
+                  "PROPOSE",
+                  "APPROVED",
+                  "REJECTED"
+                ]
+              }
+            },
+            "required": [
+              "asset_type",
+              "target_file",
+              "issue",
+              "evidence_count",
+              "priority",
+              "expected_effect",
+              "regression_risk",
+              "status"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "confirmed_defects",
+        "root_cause_candidates",
+        "recommended_changes",
+        "asset_change_candidates"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "format",
+    "record_version",
+    "record_status",
+    "record_id",
+    "execution_id",
+    "article_id",
+    "generated_at",
+    "article_context",
+    "system_evaluation",
+    "human_review",
+    "diagnosis"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "record_status": {
+            "const": "PROVISIONAL"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "human_review": {
+            "properties": {
+              "publish_ready": {
+                "type": "null"
+              },
+              "published": {
+                "type": "null"
+              },
+              "manual_edit_minutes": {
+                "type": "null"
+              },
+              "edit_level": {
+                "type": "null"
+              },
+              "edited_components": {
+                "type": "null"
+              },
+              "reviewer_notes": {
+                "type": "null"
+              },
+              "citation_observations": {
+                "type": "null"
+              },
+              "dimension_scores": {
+                "properties": {
+                  "seo_quality": {
+                    "type": "null"
+                  },
+                  "blogger_voice": {
+                    "type": "null"
+                  },
+                  "reader_satisfaction": {
+                    "type": "null"
+                  },
+                  "factual_reliability": {
+                    "type": "null"
+                  },
+                  "monetization_quality": {
+                    "type": "null"
+                  },
+                  "publish_workability": {
+                    "type": "null"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "human_review": {
+            "properties": {
+              "publish_ready": {
+                "type": "boolean"
+              },
+              "manual_edit_minutes": {
+                "type": "number",
+                "minimum": 0
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

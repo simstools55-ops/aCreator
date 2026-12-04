@@ -1,15 +1,16 @@
-# Article Learning Contract v1.1
+# Article Learning Contract v1.2
 
 ## Per-article format
 - format: SIMS_ARTICLE_LEARNING_RECORD_V1
-- record_version: 1.1.0
+- record_version: 1.2.0
 - record_status: PROVISIONAL | CONFIRMED
+- record_id: execution_idと同一
 - execution_id: Article Creator JSONと一致
 - article_id: 任意。未指定時はexecution_idを使用
 - generated_at: YYYY-MM-DD
-- article_context: keyword / article_type / monetization / platform / blog_profile_id
-- system_evaluation: publication_status / overall_score / warnings / successful_elements / suspected_defects
-- human_review: publish_ready / published / manual_edit_minutes / edit_level / edited_components / dimension_scores / reviewer_notes
+- article_context: main_keyword / article_type / monetization / platform / blog_profile_id
+- system_evaluation: publication_status / overall_score / warnings / successful_elements / suspected_defects / predicted_citation_sections
+- human_review: publish_ready / published / manual_edit_minutes / edit_level / edited_components / dimension_scores / reviewer_notes / citation_observations
 - diagnosis: confirmed_defects / root_cause_candidates / recommended_changes / asset_change_candidates
 
 ## Root cause taxonomy
@@ -77,3 +78,5 @@
 
 ## v1.5.0 citation prediction fields
 Learning records may store predicted citation sections and later human observations. Absence of observable SERP adoption must remain null and must not be inferred.
+
+新規出力は独立 article-learning-record.schema.json に従う。PROVISIONALの人手評価は各値null。予測引用はsection, candidate_type, confidence, selection_reason, observed_result（未観測null）。旧1.1.0は履歴として保持し、新規生成しない。

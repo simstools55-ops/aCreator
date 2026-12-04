@@ -26,7 +26,7 @@
     "published": null,
     "manual_edit_minutes": null,
     "edit_level": null,
-    "edited_components": [],
+    "edited_components": null,
     "dimension_scores": {
       "seo_quality": null,
       "blogger_voice": null,
@@ -35,8 +35,8 @@
       "monetization_quality": null,
       "publish_workability": null
     },
-    "reviewer_notes": "",
-    "citation_observations": []
+    "reviewer_notes": null,
+    "citation_observations": null
   },
   "diagnosis": {
     "confirmed_defects": [],

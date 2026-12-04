@@ -1,0 +1,26 @@
+[
+  {
+    "file": "貼り付けたテキスト（1）(20261204-011123).txt",
+    "old_errors": [
+      "contract_version: expected 1.4.0, got 1.0.0",
+      "product_version: expected 2.1.9, got 2.1.8"
+    ],
+    "corrected_fixture_errors": []
+  },
+  {
+    "file": "貼り付けたテキスト（1）(20261204-012622).txt",
+    "old_errors": [
+      "contract_version: expected 1.4.0, got 1.0.0",
+      "product_version: expected 2.1.9, got 2.1.8"
+    ],
+    "corrected_fixture_errors": []
+  },
+  {
+    "file": "貼り付けたテキスト（1）(20261204-014057).txt",
+    "old_errors": [
+      "contract_version: expected 1.4.0, got 1.0.0",
+      "product_version: expected 2.1.9, got 2.1.8"
+    ],
+    "corrected_fixture_errors": []
+  }
+]

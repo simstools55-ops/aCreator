@@ -1,0 +1,1 @@
+v2.1.8: distribution version consistency hotfix; explicit standalone schema access and truthful validation reporting for both outputs. No article generation, Shared, Treatment or schema changes. Canonical distribution only; legacy split-source rebuild not certified. Live UAT and SBM import pending.

@@ -5,9 +5,9 @@
   "repository_type": "PRODUCT",
   "platform": "SIMS Editorial Platform",
   "platform_compatibility": "1.x",
-  "current_version": "2.1.3",
+  "current_version": "2.1.9",
   "shared_version": "3.6.5",
-  "product_compatibility": "2.1.3",
-  "release_status": "RELEASE_CANDIDATE",
-  "notes": "Instruction organization and gate clarification; live Claude/SBM regression pending."
+  "product_compatibility": "2.1.9",
+  "release_status": "RELEASED_WITH_DOCUMENTED_LIMITATION",
+  "notes": "v2.1.9: approved for operational distribution with documented limitations on 2026-12-04. F01/F02 conditional pass; F03 mobile comparison article published and SBM registration A000205 confirmed. Canonical distribution only; legacy rebuild not certified. Human learning metrics and live learning schema validation incomplete; publication fact checks remain necessary. JSON-only SBM import failed; article information plus JSON succeeded."
 }

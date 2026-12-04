@@ -1,3 +1,23 @@
+## v2.1.9
+v2.1.9: current-release semantic version gate, external validation, generic evidence, comparison, safety, warning and learning audit. Canonical distribution only; legacy split-source rebuild not certified. v2.1.9: approved for operational distribution with documented limitations on 2026-12-04. F01/F02 conditional pass; F03 mobile comparison article published and SBM registration A000205 confirmed. Canonical distribution only; legacy rebuild not certified. Human learning metrics and live learning schema validation incomplete; publication fact checks remain necessary. JSON-only SBM import failed; article information plus JSON succeeded. Existing schemas and Treatment unchanged.
+
+## v2.1.8
+v2.1.8: distribution version consistency hotfix; explicit standalone schema access and truthful validation reporting for both outputs. No article generation, Shared, Treatment or schema changes. Canonical distribution only; legacy split-source rebuild not certified. Live UAT and SBM import pending.
+
+## v2.1.7
+v2.1.7 canonical distribution: F01–F13 common audit rules, standalone unchanged article schema and new learning 1.2.0 schema. Shared 3.6.5 and Treatment unchanged. Legacy split-source rebuild not certified; live UAT and SBM import pending.
+
+## v2.1.6
+v2.1.6: synchronized embedded output schema with existing standalone schema (version fields and BLOCKED HTML condition); generic task access and warning summary checks. Shared 3.6.5 unchanged. Canonical distribution only; legacy rebuild not certified. Live UAT pending.
+
+# v2.1.5
+
+v2.1.5: mobile length target removed; semantic paragraphs, task-first layout, warning ledger, identity separation and nested schema validation. Shared 3.6.5 and schemas unchanged. Canonical distribution only; legacy rebuild not certified. Live UAT pending.
+
+# v2.1.4
+
+v2.1.4: canonical distribution updated; Shared 3.6.5 and existing schemas unchanged. Legacy split sources are historical and not certified for rebuild. Live Claude/SBM UAT pending.
+
 # v2.1.3
 
 Instruction heading and rule organization; clarify evidence gate precedence, mobile sentence limit and valid publication statuses. Regression example moved to tests. Shared 3.6.5 and contract schemas unchanged. distribution/ is canonical; legacy split-source rebuild not certified. Live Claude/SBM tests pending.
